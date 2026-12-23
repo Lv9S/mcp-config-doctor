@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-config-doctor"
+version = "1.1.0"
+description = "Zero-dependency security & context-window token auditor for Model Context Protocol (MCP) configs (CLI + MCP Server)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Lv9S"}]
+keywords = ["mcp", "model-context-protocol", "claude-code", "cursor", "security-scanner", "linter"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://lv9s.github.io/agentshield/"
+Repository = "https://github.com/Lv9S/mcp-config-doctor"
+
+[project.scripts]
+mcp-config-doctor = "mcp_doctor_lite:main"
+
+[tool.setuptools]
+py-modules = ["mcp_doctor_lite"]
